@@ -1,0 +1,14 @@
+LibAUC/
+features/
+outputs/
+SCENT/
+
+CLAUDE.md
+
+__pycache__/
+*.py[cod]
+__MACOSX/
+.DS_Store
+**/.DS_Store
+.ipynb_checkpoints/
+*.log
